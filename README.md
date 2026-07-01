@@ -1,9 +1,8 @@
 # Hi there! I'm Minhal 👋
 
-🌸  2nd year Computer Science Student  
-💻 Currently learning Java, C, HTML & CSS  
+🌸  3rd year Computer Science Student  
+💻 Currently learning Java, C, SQL, HTML & CSS  
 🚀 Building projects, solving problems & dreaming big   
-📍 Based in Saudi Arabia | Open to remote opportunities
 
 ---
 
